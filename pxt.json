@@ -1,0 +1,16 @@
+{
+    "name": "摇杆模块",
+    "version": "1.0.0",
+    "description": "双轴按键摇杆模块",
+    "license": "WTFPL",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true
+}
